@@ -4,3 +4,5 @@
 
 # Local Claude Code wake queue / state
 .ccb/
+
+.wrangler/
